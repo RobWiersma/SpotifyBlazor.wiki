@@ -19,7 +19,7 @@ You’ll add these values to the server’s configuration file.
 1. Clone the Repository
 bash
 
-git clone https://github.com/yourname/spotify-blazor-client
+git clone https://github.com/RobWiersma/spotify-blazor-client
 cd spotify-blazor-client
 
 2. Configure Spotify Credentials
